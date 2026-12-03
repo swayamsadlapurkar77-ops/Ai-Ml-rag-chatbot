@@ -1,0 +1,15 @@
+
+langchain
+langchain-community
+langchain-core
+langchain-groq
+langchain-huggingface
+chromadb
+sentence-transformers
+pypdf
+pandas
+numpy
+requests
+beautifulsoup4
+streamlit
+python-dotenv
